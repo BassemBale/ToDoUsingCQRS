@@ -1,0 +1,26 @@
+@baseURL = https://localhost:7069
+@todoId = 9809362f-cc18-4486-b1f5-7456d4799339
+
+
+###Create Todo
+post {{baseURL}}/api/todos
+content-type:application/json
+{
+  "title" : "Go To The Cenima"
+}
+
+### Update Todod
+PUT {{baseURL}}/api/todos/{{todoId}}
+content-type:application/json
+{
+  "title":"fix the labtop",
+  "completed":true
+}
+###Delete Todo
+DELETE {{baseURL}}/api/todos/{{todoId}}
+
+###Get Todo By Id
+GET {{baseURL}}/api/todos/{{todoId}}
+
+###Get Todos
+GET {{baseURL}}/api/todos
